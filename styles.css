@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: right;
+    
+    font-family: 'Poppins', sans-serif;
+    background-color: white;
+    color: black;
+    padding: 40px 20px;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.Input-group input:valid ~ label {
+    top: 0px;
+    font-size: 10px;
+    background-color: white;
+    padding: 0 4px;
+}
+.Input-group {
+    position: relative;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    width: 200px;
+}
+.Input-group input {
+    width: 100%;
+    padding: 6px 2px;
+    border: 1px solid #068fff;
+    border-radius: 4px;
+    font-size: 12px;
+}
+.Input-group label {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    color: #4f4d4d;
+    font-size: 12px;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+.Input-group input:focus + label,input-group input:valid + label {
+    top: -1px;
+    font-size: 12px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #068fff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.neon-btn{
+border: 2px solid #068fff;
+box-shadow: 0 0 8px #068fff;
+}
+.neon-btn:hover {
+    box-shadow: 0 0 20px #068fff;
+}
